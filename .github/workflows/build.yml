@@ -4,7 +4,7 @@ on: [push, pull_request]
 jobs:
   codegen-verify:
     name: Verify code generation
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
 
       - name: Set up Go 1.23
@@ -32,10 +32,10 @@ jobs:
 
   build:
     name: Run tests
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
-        go: [ '1.23' ]
+        go: ['1.23']
 
     steps:
       - uses: actions/checkout@v3
